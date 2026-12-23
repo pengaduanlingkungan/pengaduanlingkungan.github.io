@@ -1,0 +1,1080 @@
+{
+  "staffClaimed": true,
+  "users": [
+    {
+      "id": "usr-admin",
+      "name": "Rina Kusuma",
+      "nip": "198804152014032001",
+      "phone": "0812-1000-0001",
+      "role": "admin",
+      "active": true,
+      "createdAt": "2026-08-12T13:10:32.599Z",
+      "passwordHash": "59fffb0df72177c9f2702f28463c4fd9:3b623df2923f8013da58cb13cc9ce38250039126efa0102005a52c70b675ec8b134ffebeda458c202ee3af983b14754f38b0ecf96014160aa7dffc64d2bca736"
+    },
+    {
+      "id": "usr-kabid-sampah",
+      "name": "Hendra Wijaya, S.T.",
+      "nip": "198106182008011005",
+      "phone": "0812-1000-0002",
+      "role": "kabid",
+      "departmentId": "dept-sampah",
+      "active": true,
+      "createdAt": "2026-08-12T13:10:32.600Z",
+      "passwordHash": "866155373eede78d8f942c616ec2bc04:806c0cfca0dd30a61529e1aa5613f5d55b821f58c59eb44a7c9998a495bf840b8bb4211cc61a654e5bf3c100b6f8a14bfb046f8ba8fb9485a6fc77eb53a56c9a"
+    },
+    {
+      "id": "usr-kabid-pencemaran",
+      "name": "Dr. Ratna Sari, M.Si.",
+      "nip": "197809122005012002",
+      "phone": "0812-1000-0003",
+      "role": "kabid",
+      "departmentId": "dept-pencemaran",
+      "active": true,
+      "createdAt": "2026-08-12T13:10:32.600Z",
+      "passwordHash": "496c3e816eb3364c7b433baffe5f4cf9:848d0cbf7f4de64a161af6a978c94cacd187c5e280a18d8fc5e4d4ef03f79f7d40ebe1462fd0c78d584b0f41fb088eb72178200b00369dffd400e8985156e6a4"
+    },
+    {
+      "id": "usr-kabid-pertamanan",
+      "name": "Ir. Bagus Pratama",
+      "nip": "198002202007011004",
+      "phone": "0812-1000-0004",
+      "role": "kabid",
+      "departmentId": "dept-pertamanan",
+      "active": true,
+      "createdAt": "2026-08-12T13:10:32.600Z",
+      "passwordHash": "dbf8010e9e96d6c4f1c92ec833d739a7:c27880c7dbb5999234ce2ce05536cf6f4a829739e42f4dba70a589a0d79a903896de4ab41989518e560dcf451af78e95c69035ac96afddc84425cc4fe38baaf3"
+    },
+    {
+      "id": "usr-kabid-penaatan",
+      "name": "Dra. Siti Aminah, M.Ling.",
+      "nip": "197911052006042003",
+      "phone": "0812-1000-0005",
+      "role": "kabid",
+      "departmentId": "dept-penaatan",
+      "active": true,
+      "createdAt": "2026-08-12T13:10:32.600Z",
+      "passwordHash": "5c361d25e60229d28129c39b1ab2d24c:b813bd222be36ddaaff797f95ad680cd976580a398271a112737f085e0239584d9f966536c251f9a80b6dc5f973411c74795af16c7584892017f4bb03cd8d114"
+    },
+    {
+      "id": "usr-petugas-1",
+      "name": "Budi Santoso",
+      "nip": "199003102019031001",
+      "phone": "0813-2000-0011",
+      "role": "petugas",
+      "departmentId": "dept-sampah",
+      "active": true,
+      "createdAt": "2026-09-11T13:10:32.600Z",
+      "avatarUrl": "/src/assets/images/avatar_petugas_dlhk_1796037011493.jpg",
+      "passwordHash": "8829501296bf0e8ef8ac416f431f9e4d:8aafebceb1d6e274419b1f921fe9a6b79f5ee5d0cf7cb7148c0b07fde12504241ff79ea2a90caf1fb5c9457c840b3464787cfce2e6fa03db24161bc62ef4382e"
+    },
+    {
+      "id": "usr-petugas-2",
+      "name": "Sari Wulandari",
+      "nip": "199207222020122002",
+      "phone": "0813-2000-0012",
+      "role": "petugas",
+      "departmentId": "dept-pencemaran",
+      "active": true,
+      "createdAt": "2026-09-11T13:10:32.600Z",
+      "passwordHash": "6464133756af5504d5c7ed5f348781c0:a7c25eaa38a95ed3bec056dc01704f746d15703ac632355a9a9b683396ab7dde7bae8f8cf5439c24dc70a035648bcdcf4030d513de5ff557259419830cb9bd54"
+    },
+    {
+      "id": "usr-petugas-3",
+      "name": "Dedi Kurniawan",
+      "nip": "199105142019031003",
+      "phone": "0813-2000-0013",
+      "role": "petugas",
+      "departmentId": "dept-pertamanan",
+      "active": true,
+      "createdAt": "2026-09-11T13:10:32.600Z",
+      "passwordHash": "f2a0b6b7daa4d7fd1fcafe7fad5d561c:93763ca8a358ecfa2180d232d101df3a3b45d699242bc6a159de7eefa1f74504aac763079beb3129eaa8ba16b6906a815b83594dda46731d2901fdfa6ba72017"
+    },
+    {
+      "id": "usr-petugas-4",
+      "name": "Agus Setiawan",
+      "nip": "199308082022031004",
+      "phone": "0813-2000-0014",
+      "role": "petugas",
+      "departmentId": "dept-sampah",
+      "active": true,
+      "createdAt": "2026-10-11T13:10:32.600Z",
+      "passwordHash": "c91805f7b050fcbe2a011e3b816977ea:8ce6a6382210071ad2b9cc89f50bd9327efde374649870a69a5e39f5f038d023c5f699da022dd213730182e7912a1d363495e9a1bc602280c49bedf8e67b82bc"
+    },
+    {
+      "id": "usr-petugas-5",
+      "name": "Rizky Ramadhan",
+      "nip": "199412012022031005",
+      "phone": "0813-2000-0015",
+      "role": "petugas",
+      "departmentId": "dept-penaatan",
+      "active": true,
+      "createdAt": "2026-10-11T13:10:32.600Z",
+      "passwordHash": "d82bb7fbed3b9a0e9d29f0f9521a919d:6a8adca42052fdf260872af0b4b5489e7bfa320113e2ee9ad73a332fa33b21fe019787c696f36ebd7b26931c788f2b65bf8ec55ce0fa3137f51f8a263f2f1d0e"
+    },
+    {
+      "id": "usr-kadis",
+      "name": "Drs. Ahmad Fauzi, M.M.",
+      "nip": "197001101996031001",
+      "phone": "0811-9000-0001",
+      "role": "kadis",
+      "active": true,
+      "createdAt": "2026-06-13T13:10:32.600Z",
+      "passwordHash": "3bf2362f65dbfec7c958453be2462eb3:b6a2513e06fbccce05671f2d3ffd734ddd5a70f6c73710b408a8cfc68d2119a66a530936bcfc867f3695c09dc53c18f805e6b6cc2049f8314497e914878ea0c3"
+    },
+    {
+      "id": "usr-superadmin",
+      "name": "Dimas Pradipta",
+      "nip": "198501012010011999",
+      "phone": "0811-9000-0099",
+      "role": "super_admin",
+      "active": true,
+      "createdAt": "2026-06-13T13:10:32.600Z",
+      "passwordHash": "1e07e1c1fd75a376f270b39bbd93107b:0056f631458f2d29e2a8928a54522e7ed84f505fe3b8958aa9c57bcc05311bf8ed352d8db62d1f3d9ba7b536ff16c7d7b626201c03f054137daef1f73088296d"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-sampah-liar",
+      "name": "Tumpukan Sampah Liar / TPS Penuh",
+      "description": "Pembuangan sampah sembarangan di bahu jalan, saluran air, atau TPS yang belum terangkut.",
+      "defaultDepartmentId": "dept-sampah",
+      "active": true
+    },
+    {
+      "id": "cat-pencemaran-air",
+      "name": "Pencemaran Air Sungai & Saluran",
+      "description": "Pembuangan limbah cair berwarna, berbusa, atau berbau menyengat ke sungai dan drainase.",
+      "defaultDepartmentId": "dept-pencemaran",
+      "active": true
+    },
+    {
+      "id": "cat-pencemaran-udara",
+      "name": "Polusi Udara, Asap & Kebisingan",
+      "description": "Pembakaran sampah/limbah terbuka, emisi cerobong pabrik, atau kebisingan di atas baku mutu.",
+      "defaultDepartmentId": "dept-pencemaran",
+      "active": true
+    },
+    {
+      "id": "cat-pohon-tumbang",
+      "name": "Pohon Tumbang / Rawan Tumbang",
+      "description": "Pohon tumbang menghalangi jalan/trotoar atau dahan rimbun yang membahayakan kabel dan pengguna jalan.",
+      "defaultDepartmentId": "dept-pertamanan",
+      "active": true
+    },
+    {
+      "id": "cat-taman-rth",
+      "name": "Kerusakan Taman & Ruang Terbuka Hijau",
+      "description": "Fasilitas taman kota rusak, irigasi mati, atau vandalisme area hijau publik.",
+      "defaultDepartmentId": "dept-pertamanan",
+      "active": true
+    },
+    {
+      "id": "cat-kehutanan",
+      "name": "Penebangan Liar / Alih Fungsi Lahan Hijau",
+      "description": "Penebangan pohon lindung tanpa izin atau pelanggaran penaatan lingkungan di sempadan sungai.",
+      "defaultDepartmentId": "dept-penaatan",
+      "active": true
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept-pencemaran",
+      "name": "Bidang Tata Lingkungan Dan Pengendalian Pencemaran",
+      "shortName": "Tata Lingkungan & Pencemaran",
+      "headTitle": "Kepala Bidang Tata Lingkungan & Pengendalian Pencemaran",
+      "description": "Kajian tata lingkungan, pemantauan pencemaran air sungai, limbah cair/B3 industri, kualitas udara, dan kebisingan."
+    },
+    {
+      "id": "dept-penaatan",
+      "name": "Bidang Penaatan & Peningkatan Kapasitas LH",
+      "shortName": "Penaatan & Kapasitas LH",
+      "headTitle": "Kepala Bidang Penaatan & Peningkatan Kapasitas LH",
+      "description": "Pengawasan penaatan izin lingkungan, penindakan pelanggaran lahan hijau, serta peningkatan kapasitas lingkungan hidup."
+    },
+    {
+      "id": "dept-pertamanan",
+      "name": "Bidang Kebersihan Dan Ruang Terbuka Hijau",
+      "shortName": "Kebersihan & RTH",
+      "headTitle": "Kepala Bidang Kebersihan & Ruang Terbuka Hijau",
+      "description": "Kebersihan jalan dan ruang publik, pemeliharaan taman kota, pemangkasan/evakuasi pohon tumbang, dan RTH."
+    },
+    {
+      "id": "dept-sampah",
+      "name": "Bidang Pengelolaan Persampahan",
+      "shortName": "Pengelolaan Persampahan",
+      "headTitle": "Kepala Bidang Pengelolaan Persampahan",
+      "description": "Penanganan timbunan sampah liar, TPS overload, pengangkutan sampah terpadu, dan pengelolaan persampahan."
+    }
+  ],
+  "regions": [
+    {
+      "id": "reg-sidoarjo",
+      "kecamatan": "Kecamatan Sidoarjo",
+      "kelurahanList": [
+        "Sidokumpul",
+        "Magersari",
+        "Pucang",
+        "Lemahputro",
+        "Sekardangan"
+      ],
+      "lat": -7.4478,
+      "lng": 112.7183
+    },
+    {
+      "id": "reg-waru",
+      "kecamatan": "Kecamatan Waru",
+      "kelurahanList": [
+        "Waru",
+        "Bungurasih",
+        "Pepelegi",
+        "Wedoro",
+        "Tropodo"
+      ],
+      "lat": -7.3545,
+      "lng": 112.7294
+    },
+    {
+      "id": "reg-taman",
+      "kecamatan": "Kecamatan Taman",
+      "kelurahanList": [
+        "Sepanjang",
+        "Taman",
+        "Geluran",
+        "Bebekan",
+        "Wonocolo"
+      ],
+      "lat": -7.3519,
+      "lng": 112.6956
+    },
+    {
+      "id": "reg-buduran",
+      "kecamatan": "Kecamatan Buduran",
+      "kelurahanList": [
+        "Buduran",
+        "Entalsewu",
+        "Panjunan",
+        "Sidokepung",
+        "Sukorejo"
+      ],
+      "lat": -7.4184,
+      "lng": 112.7219
+    },
+    {
+      "id": "reg-candi",
+      "kecamatan": "Kecamatan Candi",
+      "kelurahanList": [
+        "Candi",
+        "Larangan",
+        "Gelam",
+        "Bligo",
+        "Sugihwaras"
+      ],
+      "lat": -7.4792,
+      "lng": 112.7145
+    },
+    {
+      "id": "reg-krian",
+      "kecamatan": "Kecamatan Krian",
+      "kelurahanList": [
+        "Krian",
+        "Kemasan",
+        "Tambak Kemerakan",
+        "Barengkrajan"
+      ],
+      "lat": -7.4094,
+      "lng": 112.5792
+    },
+    {
+      "id": "reg-porong",
+      "kecamatan": "Kecamatan Porong",
+      "kelurahanList": [
+        "Porong",
+        "Juwetkenongo",
+        "Gedang",
+        "Kesambi"
+      ],
+      "lat": -7.5419,
+      "lng": 112.6986
+    }
+  ],
+  "reports": [
+    {
+      "id": "rep-1",
+      "ticketNumber": "DLHK-2026-0001",
+      "reporterName": "Nadia Permata",
+      "reporterContact": "0856-7712-4401 / nadia.warga@example.id",
+      "reporterEmail": "nadia.warga@example.id",
+      "reporterPhone": "0856-7712-4401",
+      "notificationChannel": "both",
+      "anonymityMode": "public",
+      "categoryId": "cat-sampah-liar",
+      "categoryName": "Tumpukan Sampah Liar / TPS Penuh",
+      "departmentId": "dept-sampah",
+      "departmentName": "Bidang Pengelolaan Persampahan",
+      "regionId": "reg-waru",
+      "kecamatan": "Kecamatan Waru",
+      "kelurahan": "Pepelegi",
+      "addressDetail": "Jl. Brigjen Katamso RT 03/RW 04 dekat saluran drainase warga",
+      "lat": -7.3612,
+      "lng": 112.7285,
+      "incidentDate": "2026-12-04",
+      "description": "Tumpukan kantong sampah rumah tangga menumpuk di pinggir jalan dan mulai masuk ke saluran air sehingga menimbulkan bau tidak sedap.",
+      "status": "Selesai",
+      "priority": "Normal",
+      "assignedOfficerIds": [
+        "usr-petugas-1",
+        "usr-petugas-4"
+      ],
+      "assignedOfficerNames": [
+        "Budi Santoso",
+        "Agus Setiawan"
+      ],
+      "officerAccepted": true,
+      "officerAcceptedAt": "2026-12-05T09:10:32.600Z",
+      "fieldNotes": "Seluruh timbunan sampah diangkut menggunakan truk arm-roll dan area selokan telah disapu bersih serta dipasangi papan imbauan.",
+      "createdAt": "2026-12-04T13:10:32.600Z",
+      "updatedAt": "2026-12-06T13:10:32.600Z",
+      "completedAt": "2026-12-06T13:10:32.600Z",
+      "evidences": [
+        {
+          "id": "ev-1a",
+          "type": "image",
+          "url": "/src/assets/images/evidence_sampah_liar_1796037010174.jpg",
+          "name": "sampah_bantarjati_awal.jpg",
+          "stage": "initial",
+          "uploadedAt": "2026-12-04T13:10:32.600Z",
+          "uploadedBy": "Nadia Permata"
+        },
+        {
+          "id": "ev-1b",
+          "type": "image",
+          "url": "/src/assets/images/evidence_perbaikan_taman_1796037010732.jpg",
+          "name": "hasil_pembersihan_bantarjati.jpg",
+          "stage": "after",
+          "uploadedAt": "2026-12-06T11:10:32.600Z",
+          "uploadedBy": "Budi Santoso"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tl-1",
+          "timestamp": "2026-12-04T13:10:32.600Z",
+          "actorName": "Nadia Permata",
+          "actorRole": "Masyarakat",
+          "action": "Laporan dibuat dan tiket diterbitkan",
+          "statusTo": "Menunggu Verifikasi"
+        },
+        {
+          "id": "tl-2",
+          "timestamp": "2026-12-04T19:10:32.600Z",
+          "actorName": "Rina Kusuma",
+          "actorRole": "Admin Operator",
+          "action": "Laporan diverifikasi & didisposisikan ke Bidang Pengelolaan Persampahan",
+          "statusTo": "Didisposisikan",
+          "note": "Segera ditindaklanjuti karena dekat saluran air."
+        },
+        {
+          "id": "tl-3",
+          "timestamp": "2026-12-05T03:10:32.600Z",
+          "actorName": "Hendra Wijaya, S.T.",
+          "actorRole": "Kepala Bidang Pengelolaan Persampahan",
+          "action": "Menugaskan Budi Santoso & Agus Setiawan",
+          "note": "Target selesai dalam 48 jam."
+        },
+        {
+          "id": "tl-4",
+          "timestamp": "2026-12-06T11:10:32.600Z",
+          "actorName": "Budi Santoso",
+          "actorRole": "Petugas Lapangan",
+          "action": "Mengunggah foto sesudah penanganan dan menyelesaikan tugas lapangan",
+          "statusTo": "Menunggu Persetujuan"
+        },
+        {
+          "id": "tl-5",
+          "timestamp": "2026-12-06T13:10:32.600Z",
+          "actorName": "Hendra Wijaya, S.T.",
+          "actorRole": "Kepala Bidang Pengelolaan Persampahan",
+          "action": "Hasil tindak lanjut disetujui & laporan dinyatakan selesai",
+          "statusTo": "Selesai"
+        }
+      ],
+      "notifications": [
+        {
+          "id": "notif-1",
+          "timestamp": "2026-12-04T13:10:32.600Z",
+          "channel": "WhatsApp",
+          "recipient": "0856-7712-4401",
+          "subject": "Tiket Diterima DLHK-2026-0001",
+          "message": "Terima kasih Nadia Permata, laporan Anda DLHK-2026-0001 telah kami terima.",
+          "status": "Terkirim"
+        },
+        {
+          "id": "notif-2",
+          "timestamp": "2026-12-06T13:10:32.600Z",
+          "channel": "Email",
+          "recipient": "nadia.warga@example.id",
+          "subject": "Laporan DLHK-2026-0001 Selesai",
+          "message": "Penanganan laporan DLHK-2026-0001 telah selesai ditangani.",
+          "status": "Terkirim"
+        }
+      ]
+    },
+    {
+      "id": "rep-2",
+      "ticketNumber": "DLHK-2026-0002",
+      "reporterName": "Andi Pratama",
+      "reporterContact": "0812-8899-1201",
+      "reporterPhone": "0812-8899-1201",
+      "notificationChannel": "whatsapp",
+      "anonymityMode": "public",
+      "categoryId": "cat-pencemaran-air",
+      "categoryName": "Pencemaran Air Sungai & Saluran",
+      "departmentId": "dept-pencemaran",
+      "departmentName": "Bidang Tata Lingkungan Dan Pengendalian Pencemaran",
+      "regionId": "reg-taman",
+      "kecamatan": "Kecamatan Taman",
+      "kelurahan": "Sepanjang",
+      "addressDetail": "Aliran Kali Mas / Avour bawah Jembatan Sepanjang",
+      "lat": -7.3498,
+      "lng": 112.6942,
+      "incidentDate": "2026-12-08",
+      "description": "Air sungai berubah warna keruh kecokelatan disertai busa putih pekat keluar dari gorong-gorong sisi timur sejak pagi hari.",
+      "status": "Sedang Ditangani",
+      "priority": "Darurat",
+      "assignedOfficerIds": [
+        "usr-petugas-2"
+      ],
+      "assignedOfficerNames": [
+        "Sari Wulandari"
+      ],
+      "officerAccepted": true,
+      "officerAcceptedAt": "2026-12-08T21:10:32.600Z",
+      "fieldNotes": "Sampel air telah diambil di 3 titik untuk uji laboratorium COD/BOD dan penelusuran pipa outlet.",
+      "createdAt": "2026-12-08T13:10:32.600Z",
+      "updatedAt": "2026-12-09T03:10:32.600Z",
+      "evidences": [
+        {
+          "id": "ev-2a",
+          "type": "image",
+          "url": "/src/assets/images/evidence_pencemaran_sungai_1796037009980.jpg",
+          "name": "busa_sungai_bondongan.jpg",
+          "stage": "initial",
+          "uploadedAt": "2026-12-08T13:10:32.600Z",
+          "uploadedBy": "Andi Pratama"
+        },
+        {
+          "id": "ev-2b",
+          "type": "image",
+          "url": "/src/assets/images/evidence_pencemaran_sungai_1796037009980.jpg",
+          "name": "pengambilan_sampel_air.jpg",
+          "stage": "before",
+          "uploadedAt": "2026-12-09T01:10:32.600Z",
+          "uploadedBy": "Sari Wulandari"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tl-21",
+          "timestamp": "2026-12-08T13:10:32.600Z",
+          "actorName": "Andi Pratama",
+          "actorRole": "Masyarakat",
+          "action": "Laporan pencemaran air dikirim",
+          "statusTo": "Menunggu Verifikasi"
+        },
+        {
+          "id": "tl-22",
+          "timestamp": "2026-12-08T17:10:32.600Z",
+          "actorName": "Rina Kusuma",
+          "actorRole": "Admin Operator",
+          "action": "Diverifikasi sebagai Darurat & didisposisikan ke Bidang Tata Lingkungan Dan Pengendalian Pencemaran",
+          "statusTo": "Didisposisikan"
+        },
+        {
+          "id": "tl-23",
+          "timestamp": "2026-12-08T19:10:32.600Z",
+          "actorName": "Dr. Ratna Sari, M.Si.",
+          "actorRole": "Kepala Bidang Tata Lingkungan & Pengendalian Pencemaran",
+          "action": "Menugaskan Sari Wulandari untuk pengambilan sampel segera"
+        },
+        {
+          "id": "tl-24",
+          "timestamp": "2026-12-09T03:10:32.600Z",
+          "actorName": "Sari Wulandari",
+          "actorRole": "Petugas Lapangan",
+          "action": "Status diperbarui: Sedang Ditangani (pengambilan sampel air)",
+          "statusTo": "Sedang Ditangani"
+        }
+      ],
+      "notifications": [
+        {
+          "id": "notif-21",
+          "timestamp": "2026-12-08T13:10:32.600Z",
+          "channel": "WhatsApp",
+          "recipient": "0812-8899-1201",
+          "subject": "Tiket Diterima DLHK-2026-0002",
+          "message": "Laporan pencemaran air DLHK-2026-0002 telah terdaftar dengan prioritas Darurat.",
+          "status": "Terkirim"
+        }
+      ]
+    },
+    {
+      "id": "rep-3",
+      "ticketNumber": "DLHK-2026-0003",
+      "reporterName": "Rahmat Hidayat",
+      "reporterContact": "rahmat.h@example.id",
+      "reporterEmail": "rahmat.h@example.id",
+      "notificationChannel": "email",
+      "anonymityMode": "public",
+      "categoryId": "cat-pohon-tumbang",
+      "categoryName": "Pohon Tumbang / Rawan Tumbang",
+      "departmentId": "dept-pertamanan",
+      "departmentName": "Bidang Kebersihan Dan Ruang Terbuka Hijau",
+      "regionId": "reg-sidoarjo",
+      "kecamatan": "Kecamatan Sidoarjo",
+      "kelurahan": "Sidokumpul",
+      "addressDetail": "Trotoar sisi utara Alun-Alun Sidoarjo Jl. A. Yani",
+      "lat": -7.4461,
+      "lng": 112.7178,
+      "incidentDate": "2026-12-09",
+      "description": "Dahan pohon angsana berukuran besar patah akibat hujan angin semalam dan menutup sebagian jalur pejalan kaki serta bahu jalan.",
+      "status": "Didisposisikan",
+      "priority": "Normal",
+      "assignedOfficerIds": [],
+      "assignedOfficerNames": [],
+      "officerAccepted": false,
+      "createdAt": "2026-12-09T13:10:32.600Z",
+      "updatedAt": "2026-12-09T21:10:32.600Z",
+      "evidences": [
+        {
+          "id": "ev-3a",
+          "type": "image",
+          "url": "/src/assets/images/evidence_pohon_tumbang_1796037010044.jpg",
+          "name": "pohon_tumbang_sudirman.jpg",
+          "stage": "initial",
+          "uploadedAt": "2026-12-09T13:10:32.600Z",
+          "uploadedBy": "Rahmat Hidayat"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tl-31",
+          "timestamp": "2026-12-09T13:10:32.600Z",
+          "actorName": "Rahmat Hidayat",
+          "actorRole": "Masyarakat",
+          "action": "Laporan pohon tumbang masuk",
+          "statusTo": "Menunggu Verifikasi"
+        },
+        {
+          "id": "tl-32",
+          "timestamp": "2026-12-09T21:10:32.600Z",
+          "actorName": "Rina Kusuma",
+          "actorRole": "Admin Operator",
+          "action": "Diverifikasi & didisposisikan ke Bidang Kebersihan Dan Ruang Terbuka Hijau",
+          "statusTo": "Didisposisikan"
+        }
+      ],
+      "notifications": [
+        {
+          "id": "notif-31",
+          "timestamp": "2026-12-09T21:10:32.600Z",
+          "channel": "Email",
+          "recipient": "rahmat.h@example.id",
+          "subject": "Update Tiket DLHK-2026-0003",
+          "message": "Laporan Anda telah diteruskan ke Bidang Kebersihan Dan Ruang Terbuka Hijau untuk penugasan tim evakuasi.",
+          "status": "Terkirim"
+        }
+      ]
+    },
+    {
+      "id": "rep-4",
+      "ticketNumber": "DLHK-2026-0004",
+      "reporterName": "Dewi Lestari",
+      "reporterContact": "0819-3344-9900",
+      "reporterPhone": "0819-3344-9900",
+      "notificationChannel": "whatsapp",
+      "anonymityMode": "public",
+      "categoryId": "cat-sampah-liar",
+      "categoryName": "Tumpukan Sampah Liar / TPS Penuh",
+      "regionId": "reg-candi",
+      "kecamatan": "Kecamatan Candi",
+      "kelurahan": "Larangan",
+      "addressDetail": "Belakang Pasar Larangan Jl. Raya Candi No. 45",
+      "lat": -7.4712,
+      "lng": 112.7158,
+      "incidentDate": "2026-12-10",
+      "description": "Kontainer TPS meluber hingga ke jalan akses pasar sejak 2 hari lalu, truk pengangkut belum datang.",
+      "status": "Menunggu Verifikasi",
+      "priority": "Normal",
+      "assignedOfficerIds": [],
+      "assignedOfficerNames": [],
+      "officerAccepted": false,
+      "createdAt": "2026-12-10T08:10:32.600Z",
+      "updatedAt": "2026-12-10T08:10:32.600Z",
+      "evidences": [
+        {
+          "id": "ev-4a",
+          "type": "image",
+          "url": "/src/assets/images/evidence_sampah_liar_1796037010174.jpg",
+          "name": "tps_baranangsiang.jpg",
+          "stage": "initial",
+          "uploadedAt": "2026-12-10T08:10:32.600Z",
+          "uploadedBy": "Dewi Lestari"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tl-41",
+          "timestamp": "2026-12-10T08:10:32.600Z",
+          "actorName": "Dewi Lestari",
+          "actorRole": "Masyarakat",
+          "action": "Laporan dikirim oleh pelapor",
+          "statusTo": "Menunggu Verifikasi"
+        }
+      ],
+      "notifications": [
+        {
+          "id": "notif-41",
+          "timestamp": "2026-12-10T08:10:32.600Z",
+          "channel": "WhatsApp",
+          "recipient": "0819-3344-9900",
+          "subject": "Tiket Diterima DLHK-2026-0004",
+          "message": "Laporan Anda dengan nomor tiket DLHK-2026-0004 sedang menunggu verifikasi operator.",
+          "status": "Terkirim"
+        }
+      ]
+    },
+    {
+      "id": "rep-5",
+      "ticketNumber": "DLHK-2026-0005",
+      "reporterName": "Haryanto",
+      "reporterContact": "haryanto@example.id",
+      "reporterEmail": "haryanto@example.id",
+      "notificationChannel": "email",
+      "anonymityMode": "public",
+      "categoryId": "cat-taman-rth",
+      "categoryName": "Kerusakan Taman & Ruang Terbuka Hijau",
+      "departmentId": "dept-pertamanan",
+      "departmentName": "Bidang Kebersihan Dan Ruang Terbuka Hijau",
+      "regionId": "reg-sidoarjo",
+      "kecamatan": "Kecamatan Sidoarjo",
+      "kelurahan": "Pucang",
+      "addressDetail": "Jalur Hijau Jl. Pahlawan depan GOR Delta Sidoarjo",
+      "lat": -7.4494,
+      "lng": 112.7042,
+      "incidentDate": "2026-12-07",
+      "description": "Tanaman pembatas median jalan layu, saluran air tersumbat sampah daun, dan tempat sampah terpilah perlu penggantian.",
+      "status": "Menunggu Persetujuan",
+      "priority": "Normal",
+      "assignedOfficerIds": [
+        "usr-petugas-3"
+      ],
+      "assignedOfficerNames": [
+        "Dedi Kurniawan"
+      ],
+      "officerAccepted": true,
+      "officerAcceptedAt": "2026-12-08T01:10:32.600Z",
+      "fieldNotes": "Perapian semak, pembersihan saluran median, dan pemasangan 1 set tempat sampah terpilah 3 warna selesai dikerjakan.",
+      "createdAt": "2026-12-07T13:10:32.600Z",
+      "updatedAt": "2026-12-10T10:10:32.600Z",
+      "evidences": [
+        {
+          "id": "ev-5a",
+          "type": "image",
+          "url": "/src/assets/images/evidence_sampah_liar_1796037010174.jpg",
+          "name": "kondisi_sebelum_juanda.jpg",
+          "stage": "before",
+          "uploadedAt": "2026-12-08T13:10:32.600Z",
+          "uploadedBy": "Dedi Kurniawan"
+        },
+        {
+          "id": "ev-5b",
+          "type": "image",
+          "url": "/src/assets/images/evidence_perbaikan_taman_1796037010732.jpg",
+          "name": "kondisi_sesudah_juanda.jpg",
+          "stage": "after",
+          "uploadedAt": "2026-12-10T10:10:32.600Z",
+          "uploadedBy": "Dedi Kurniawan"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tl-51",
+          "timestamp": "2026-12-07T13:10:32.600Z",
+          "actorName": "Haryanto",
+          "actorRole": "Masyarakat",
+          "action": "Laporan masuk",
+          "statusTo": "Menunggu Verifikasi"
+        },
+        {
+          "id": "tl-52",
+          "timestamp": "2026-12-07T17:10:32.600Z",
+          "actorName": "Rina Kusuma",
+          "actorRole": "Admin Operator",
+          "action": "Didisposisikan ke Bidang Kebersihan Dan Ruang Terbuka Hijau",
+          "statusTo": "Didisposisikan"
+        },
+        {
+          "id": "tl-53",
+          "timestamp": "2026-12-07T23:10:32.600Z",
+          "actorName": "Ir. Bagus Pratama",
+          "actorRole": "Kepala Bidang Kebersihan & Ruang Terbuka Hijau",
+          "action": "Menugaskan Dedi Kurniawan"
+        },
+        {
+          "id": "tl-54",
+          "timestamp": "2026-12-10T10:10:32.600Z",
+          "actorName": "Dedi Kurniawan",
+          "actorRole": "Petugas Lapangan",
+          "action": "Penanganan selesai, menunggu pemeriksaan & persetujuan Kepala Bidang",
+          "statusTo": "Menunggu Persetujuan"
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": "rep-6",
+      "ticketNumber": "DLHK-2026-0006",
+      "reporterName": "Eko Nugroho",
+      "reporterContact": "0815-4432-8812",
+      "reporterPhone": "0815-4432-8812",
+      "notificationChannel": "whatsapp",
+      "anonymityMode": "public",
+      "categoryId": "cat-sampah-liar",
+      "categoryName": "Tumpukan Sampah Liar / TPS Penuh",
+      "departmentId": "dept-sampah",
+      "departmentName": "Bidang Pengelolaan Persampahan",
+      "regionId": "reg-buduran",
+      "kecamatan": "Kecamatan Buduran",
+      "kelurahan": "Entalsewu",
+      "addressDetail": "Jl. Raya Buduran Gang Masjid No. 12",
+      "lat": -7.4198,
+      "lng": 112.7204,
+      "incidentDate": "2026-12-05",
+      "description": "Sampah puing dan limbah rumah tangga dibuang di lahan kosong sudut gang selama seminggu.",
+      "status": "Dalam Perjalanan",
+      "priority": "Normal",
+      "assignedOfficerIds": [
+        "usr-petugas-1"
+      ],
+      "assignedOfficerNames": [
+        "Budi Santoso"
+      ],
+      "officerAccepted": true,
+      "officerAcceptedAt": "2026-12-09T11:10:32.600Z",
+      "fieldNotes": "Tim armada sedang menuju lokasi membawa 1 unit truk pengangkut.",
+      "createdAt": "2026-12-05T13:10:32.600Z",
+      "updatedAt": "2026-12-10T11:10:32.600Z",
+      "evidences": [
+        {
+          "id": "ev-6a",
+          "type": "image",
+          "url": "/src/assets/images/evidence_sampah_liar_1796037010174.jpg",
+          "name": "sampah_menteng.jpg",
+          "stage": "initial",
+          "uploadedAt": "2026-12-05T13:10:32.600Z",
+          "uploadedBy": "Eko Nugroho"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tl-61",
+          "timestamp": "2026-12-05T13:10:32.600Z",
+          "actorName": "Eko Nugroho",
+          "actorRole": "Masyarakat",
+          "action": "Laporan dikirim",
+          "statusTo": "Menunggu Verifikasi"
+        },
+        {
+          "id": "tl-62",
+          "timestamp": "2026-12-06T13:10:32.600Z",
+          "actorName": "Rina Kusuma",
+          "actorRole": "Admin Operator",
+          "action": "Didisposisikan ke Bidang Pengelolaan Persampahan",
+          "statusTo": "Didisposisikan"
+        },
+        {
+          "id": "tl-63",
+          "timestamp": "2026-12-10T11:10:32.600Z",
+          "actorName": "Budi Santoso",
+          "actorRole": "Petugas Lapangan",
+          "action": "Dalam perjalanan ke lokasi",
+          "statusTo": "Dalam Perjalanan"
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": "rep-7",
+      "ticketNumber": "DLHK-2026-0007",
+      "reporterName": "Pelapor Dirahasiakan",
+      "reporterContact": "0821-5500-7719",
+      "reporterPhone": "0821-5500-7719",
+      "notificationChannel": "whatsapp",
+      "anonymityMode": "confidential",
+      "categoryId": "cat-pencemaran-udara",
+      "categoryName": "Polusi Udara, Asap & Kebisingan",
+      "departmentId": "dept-pencemaran",
+      "departmentName": "Bidang Tata Lingkungan Dan Pengendalian Pencemaran",
+      "regionId": "reg-krian",
+      "kecamatan": "Kecamatan Krian",
+      "kelurahan": "Tambak Kemerakan",
+      "addressDetail": "Area gudang belakang Jl. Raya Krian KM 3",
+      "lat": -7.4112,
+      "lng": 112.5835,
+      "incidentDate": "2026-12-07",
+      "description": "Aktivitas pembakaran limbah plastik di lahan tertutup setiap malam pukul 21.00–23.00 menyebabkan sesak napas warga sekitar.",
+      "status": "Kendala",
+      "priority": "Normal",
+      "assignedOfficerIds": [
+        "usr-petugas-2"
+      ],
+      "assignedOfficerNames": [
+        "Sari Wulandari"
+      ],
+      "officerAccepted": true,
+      "officerAcceptedAt": "2026-12-08T13:10:32.600Z",
+      "fieldNotes": "Pengecekan awal dilakukan, tercium bau pembakaran plastik di sekitar pagar gudang.",
+      "fieldObstacle": "Gerbang kawasan pergudangan terkunci saat tim tiba, perlu koordinasi jadwal inspeksi bersama Satpol PP & RT setempat.",
+      "createdAt": "2026-12-07T13:10:32.600Z",
+      "updatedAt": "2026-12-10T05:10:32.600Z",
+      "evidences": [],
+      "timeline": [
+        {
+          "id": "tl-71",
+          "timestamp": "2026-12-07T13:10:32.600Z",
+          "actorName": "Identitas Dirahasiakan",
+          "actorRole": "Masyarakat",
+          "action": "Laporan rahasia dikirim",
+          "statusTo": "Menunggu Verifikasi"
+        },
+        {
+          "id": "tl-72",
+          "timestamp": "2026-12-08T01:10:32.600Z",
+          "actorName": "Rina Kusuma",
+          "actorRole": "Admin Operator",
+          "action": "Didisposisikan ke Bidang Tata Lingkungan Dan Pengendalian Pencemaran",
+          "statusTo": "Didisposisikan"
+        },
+        {
+          "id": "tl-73",
+          "timestamp": "2026-12-10T05:10:32.600Z",
+          "actorName": "Sari Wulandari",
+          "actorRole": "Petugas Lapangan",
+          "action": "Melaporkan kendala akses di lapangan",
+          "statusTo": "Kendala",
+          "note": "Gerbang kawasan terkunci, perlu pendampingan aparat wilayah."
+        }
+      ],
+      "notifications": []
+    },
+    {
+      "id": "rep-8",
+      "ticketNumber": "DLHK-2026-0008",
+      "reporterName": "Anonim",
+      "reporterContact": "Tidak dicantumkan (Anonim)",
+      "notificationChannel": "email",
+      "anonymityMode": "anonymous",
+      "categoryId": "cat-kehutanan",
+      "categoryName": "Penebangan Liar / Alih Fungsi Lahan Hijau",
+      "regionId": "reg-porong",
+      "kecamatan": "Kecamatan Porong",
+      "kelurahan": "Gedang",
+      "addressDetail": "Sempadan Kali Porong dekat Kawasan Hijau",
+      "lat": -7.5391,
+      "lng": 112.7014,
+      "incidentDate": "2026-12-10",
+      "description": "Terlihat 3 pohon trembesi besar di area sempadan hijau ditebang tanpa papan izin proyek.",
+      "status": "Menunggu Verifikasi",
+      "priority": "Normal",
+      "assignedOfficerIds": [],
+      "assignedOfficerNames": [],
+      "officerAccepted": false,
+      "createdAt": "2026-12-10T11:10:32.600Z",
+      "updatedAt": "2026-12-10T11:10:32.600Z",
+      "evidences": [
+        {
+          "id": "ev-8a",
+          "type": "image",
+          "url": "/src/assets/images/evidence_pohon_tumbang_1796037010044.jpg",
+          "name": "penebangan_sempadan.jpg",
+          "stage": "initial",
+          "uploadedAt": "2026-12-10T11:10:32.600Z",
+          "uploadedBy": "Anonim"
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tl-81",
+          "timestamp": "2026-12-10T11:10:32.600Z",
+          "actorName": "Anonim",
+          "actorRole": "Masyarakat",
+          "action": "Laporan anonim dikirim",
+          "statusTo": "Menunggu Verifikasi"
+        }
+      ],
+      "notifications": []
+    }
+  ],
+  "notificationTemplates": {
+    "ticketCreated": "Halo {{reporterName}}, pengaduan Anda dengan nomor tiket {{ticketNumber}} kategori {{categoryName}} telah kami terima dan sedang menunggu verifikasi.",
+    "statusUpdated": "Update Tiket {{ticketNumber}}: Status pengaduan Anda saat ini adalah \"{{status}}\" ({{department}}). Pantau progres di portal DLHK Care.",
+    "ticketCompleted": "Tiket {{ticketNumber}} telah SELESAI ditangani oleh {{department}}. Terima kasih atas laporan Anda.",
+    "ticketRejected": "Mohon maaf, tiket {{ticketNumber}} tidak dapat diproses lebih lanjut. Alasan: {{reason}}."
+  },
+  "siteContent": {
+    "agencyName": "Dinas Lingkungan Hidup dan Kebersihan (DLHK) Kab. Sidoarjo",
+    "cityRegion": "Pemerintah Kabupaten Sidoarjo",
+    "heroTitle": "Laporkan Masalah Lingkungan Secara Cepat, Terbuka, dan Terpantau.",
+    "heroSubtitle": "Saluran resmi masyarakat Kabupaten Sidoarjo untuk melaporkan timbunan sampah liar, pencemaran sungai & udara, pohon tumbang, serta kerusakan ruang terbuka hijau tanpa perlu akun—cukup isi identitas saat melapor dan pantau lewat nomor tiket.",
+    "profileText": "Dinas Lingkungan Hidup dan Kebersihan Kabupaten Sidoarjo bertugas menjaga kualitas lingkungan hidup, pengelolaan persampahan terpadu, pengendalian pencemaran air dan udara, serta pelestarian ruang terbuka hijau.",
+    "contactPhone": "(031) 896-3184",
+    "contactEmail": "dlhk.sidoarjokab@gmail.com",
+    "officeAddress": "Jl. Siwalanpanji No. 36, Buduran, Kabupaten Sidoarjo 61252",
+    "workflowSteps": [
+      {
+        "step": "01",
+        "title": "Kirim Pengaduan & Lokasi",
+        "description": "Isi uraian kejadian, unggah foto/video bukti, dan tandai titik koordinat lewat GPS atau peta interaktif."
+      },
+      {
+        "step": "02",
+        "title": "Verifikasi & Disposisi",
+        "description": "Operator memvalidasi laporan, menandai kondisi darurat bila diperlukan, dan meneruskan ke Bidang teknis terkait."
+      },
+      {
+        "step": "03",
+        "title": "Penanganan Lapangan",
+        "description": "Petugas lapangan menuju lokasi, mengunggah foto sebelum & sesudah penanganan, serta melaporkan kendala bila ada."
+      },
+      {
+        "step": "04",
+        "title": "Persetujuan & Selesai",
+        "description": "Kepala Bidang memverifikasi hasil kerja dan dokumentasi sesudah penanganan sebelum laporan dinyatakan Selesai."
+      }
+    ],
+    "faqs": [
+      {
+        "id": "faq-1",
+        "question": "Apakah warga harus membuat atau mendaftar akun untuk melapor?",
+        "answer": "Tidak perlu. Warga cukup mengisi identitas pelapor pada formulir (atau memilih opsi anonim/dirahasiakan), lalu menggunakan Nomor Tiket untuk mengecek status dan riwayat penanganan."
+      },
+      {
+        "id": "faq-2",
+        "question": "Bagaimana jika saya ingin identitas saya dirahasiakan?",
+        "answer": "Anda dapat memilih opsi \"Identitas Dirahasiakan\" (nama disembunyikan dari publik tetapi petugas masih bisa menghubungi Anda) atau \"Anonim Penuh\" (identitas tidak ditampilkan maupun dicatat)."
+      },
+      {
+        "id": "faq-4",
+        "question": "Bagaimana cara memantau perkembangan tiket saya?",
+        "answer": "Masukkan Nomor Tiket (contoh: DLHK-2026-0001) pada menu Cek Tiket untuk melihat lini masa kronologis, petugas yang ditugaskan, dan foto hasil penanganan."
+      }
+    ]
+  },
+  "rolePermissions": [
+    {
+      "role": "masyarakat",
+      "label": "Masyarakat (Pelapor)",
+      "permissions": [
+        "Buat Laporan (Publik/Anonim)",
+        "Lacak Tiket",
+        "Lihat Peta Publik"
+      ]
+    },
+    {
+      "role": "admin",
+      "label": "Admin / Operator Pengaduan",
+      "permissions": [
+        "Verifikasi Laporan",
+        "Tandai Duplikat/Tolak",
+        "Tandai Laporan Darurat",
+        "Disposisi ke Bidang",
+        "Ekspor Rekap"
+      ]
+    },
+    {
+      "role": "kabid",
+      "label": "Kepala Bidang / Seksi",
+      "permissions": [
+        "Dashboard Khusus Bidang",
+        "Tugaskan Petugas Lapangan",
+        "Setujui / Tolak Hasil Petugas",
+        "Kembalikan / Disposisi Ulang"
+      ]
+    },
+    {
+      "role": "petugas",
+      "label": "Petugas Lapangan",
+      "permissions": [
+        "Lihat Daftar Tugas",
+        "Navigasi Peta Lokasi",
+        "Konfirmasi Terima Tugas",
+        "Perbarui Status & Kendala",
+        "Unggah Foto Sebelum/Sesudah"
+      ]
+    },
+    {
+      "role": "kadis",
+      "label": "Kepala Dinas / Pimpinan",
+      "permissions": [
+        "Dashboard Eksekutif (Read-Only)",
+        "Riwayat Pengaduan Lengkap",
+        "Pantau Laporan Darurat",
+        "Statistik Kinerja Bidang",
+        "Unduh Laporan Excel/PDF"
+      ]
+    },
+    {
+      "role": "super_admin",
+      "label": "Super Admin",
+      "permissions": [
+        "Kelola Akun & Peran",
+        "Data Master Kategori/Bidang/Wilayah",
+        "CMS Konten Publik",
+        "Audit Log & Backup/Restore"
+      ]
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-1796908514903-m11o",
+      "timestamp": "2026-12-10T13:15:14.903Z",
+      "actorId": "usr-superadmin",
+      "actorName": "Dimas Pradipta",
+      "actorRole": "super_admin",
+      "action": "UBAH_PENGATURAN_SISTEM",
+      "target": "Konfigurasi",
+      "detail": "Memperbarui konten halaman atau hak akses."
+    },
+    {
+      "id": "aud-1796908457497-z4fl",
+      "timestamp": "2026-12-10T13:14:17.497Z",
+      "actorId": "usr-superadmin",
+      "actorName": "Dimas Pradipta",
+      "actorRole": "super_admin",
+      "action": "AKTIVASI_PORTAL_STAF",
+      "target": "Sistem Autentikasi",
+      "detail": "Kata sandi awal akun staf berhasil diaktifkan."
+    },
+    {
+      "id": "aud-1",
+      "timestamp": "2026-12-08T17:10:32.600Z",
+      "actorId": "usr-admin",
+      "actorName": "Rina Kusuma",
+      "actorRole": "admin",
+      "action": "DISPOSISI_LAPORAN",
+      "target": "DLHK-2026-0002",
+      "detail": "Menetapkan status Darurat dan mendisposisikan ke Bidang Tata Lingkungan Dan Pengendalian Pencemaran."
+    },
+    {
+      "id": "aud-2",
+      "timestamp": "2026-12-06T13:10:32.600Z",
+      "actorId": "usr-kabid-sampah",
+      "actorName": "Hendra Wijaya, S.T.",
+      "actorRole": "kabid",
+      "action": "SETUJUI_PENANGANAN",
+      "target": "DLHK-2026-0001",
+      "detail": "Menyetujui foto hasil penanganan oleh Budi Santoso dan menyelesaikan tiket."
+    }
+  ],
+  "ticketSequence": 8
+}

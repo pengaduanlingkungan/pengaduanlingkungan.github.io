@@ -1,0 +1,6 @@
+{
+  "name": "DLHK Care - Layanan Pengaduan Lingkungan Hidup & Kehutanan",
+  "description": "Sistem pengaduan masyarakat terpadu Dinas Lingkungan Hidup dan Kehutanan dengan pelacakan tiket, pemetaan lokasi GPS, disposisi bidang, tindak lanjut petugas lapangan, dan dasbor eksekutif.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
